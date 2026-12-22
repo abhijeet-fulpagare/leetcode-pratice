@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/abhijeet-fulpagare/leetcode-pratice/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/abhijeet-fulpagare/leetcode-pratice/tree/master/0049-group-anagrams) |
 | [0064-minimum-path-sum](https://github.com/abhijeet-fulpagare/leetcode-pratice/tree/master/0064-minimum-path-sum) |
 | [0120-triangle](https://github.com/abhijeet-fulpagare/leetcode-pratice/tree/master/0120-triangle) |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/abhijeet-fulpagare/leetcode-pratice/tree/master/0001-two-sum) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/abhijeet-fulpagare/leetcode-pratice/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0049-group-anagrams](https://github.com/abhijeet-fulpagare/leetcode-pratice/tree/master/0049-group-anagrams) |
 | [0208-implement-trie-prefix-tree](https://github.com/abhijeet-fulpagare/leetcode-pratice/tree/master/0208-implement-trie-prefix-tree) |
