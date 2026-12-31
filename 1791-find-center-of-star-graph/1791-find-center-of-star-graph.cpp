@@ -1,29 +1,9 @@
 class Solution {
 public:
-    int findCenter(vector<vector<int>>& edges) 
-    {
-        vector<int>feq(1e5+1,0);
-
-        for(auto i:edges)
-        {
-            feq[i[0]]++;
-            feq[i[1]]++;
+    int findCenter(vector<vector<int>>& edges) {
+        if (edges[0][0] == edges[1][0] || edges[0][0] == edges[1][1]) {
+            return edges[0][0];
         }
-
-        int ans = 0;
-        int maxi = 0;
-
-        for(int i=0 ; i<1e5+1 ; i++)
-        {
-            if(feq[i] > maxi)
-            {
-                maxi = feq[i];
-                ans = i;
-            }
-        }
-        
-
-        return ans;
-        
+        return edges[0][1];
     }
 };
